@@ -1,0 +1,687 @@
+[
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetAllocationController",
+    "Method": "Allocate",
+    "RelativePath": "api/AssetAllocation/Allocate Asset",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newAsset",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.AllocateAsset",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetAllocationController",
+    "Method": "GetAll",
+    "RelativePath": "api/AssetAllocation/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetAllocationController",
+    "Method": "GetById",
+    "RelativePath": "api/AssetAllocation/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetAllocationController",
+    "Method": "GetCurrentlyAllocated",
+    "RelativePath": "api/AssetAllocation/GetCurrentlyAllocated",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetAllocationController",
+    "Method": "UpdateRemarks",
+    "RelativePath": "api/AssetAllocation/UpdateRemarks",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "remarks",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetExpirationController",
+    "Method": "GetAll",
+    "RelativePath": "api/AssetExpiration/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetExpirationController",
+    "Method": "GetById",
+    "RelativePath": "api/AssetExpiration/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetExpirationController",
+    "Method": "GetExpiringSoon",
+    "RelativePath": "api/AssetExpiration/GetExpiringSoon",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetExpirationController",
+    "Method": "Create",
+    "RelativePath": "api/AssetExpiration/Retire Asset",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newAsset",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.ExpireAsset",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetExpirationController",
+    "Method": "UpdateRemarks",
+    "RelativePath": "api/AssetExpiration/UpdateRemarks",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "remarks",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetReportController",
+    "Method": "GetAssetHistory",
+    "RelativePath": "api/AssetReport/GetAssetHistory",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "assetId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetReportController",
+    "Method": "GetExpiringSoon",
+    "RelativePath": "api/AssetReport/GetExpiringSoon",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "daysAhead",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetRevocationController",
+    "Method": "GetAll",
+    "RelativePath": "api/AssetRevocation/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetRevocationController",
+    "Method": "GetById",
+    "RelativePath": "api/AssetRevocation/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetRevocationController",
+    "Method": "Revoke",
+    "RelativePath": "api/AssetRevocation/Revoke Asset",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newAsset",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.RevokeAsset",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.AssetRevocationController",
+    "Method": "UpdateRemarks",
+    "RelativePath": "api/AssetRevocation/UpdateRemarks",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "remarks",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.LoginController",
+    "Method": "Login_Auth",
+    "RelativePath": "api/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cc",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.loginModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [],
+    "Tags": [
+      "Authentication"
+    ]
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.NewAssetController",
+    "Method": "Create",
+    "RelativePath": "api/NewAsset/AddNewAsset",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newAsset",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.CreateAsset",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.NewAssetController",
+    "Method": "GetAll",
+    "RelativePath": "api/NewAsset/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pagenum",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.NewAssetController",
+    "Method": "GetAvailableStock",
+    "RelativePath": "api/NewAsset/GetAvailableStock",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.NewAssetController",
+    "Method": "GetById",
+    "RelativePath": "api/NewAsset/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.NewAssetController",
+    "Method": "Update",
+    "RelativePath": "api/NewAsset/Update",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Asset_ID_To_Update",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "newAsset",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.CreateAsset",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "CreateAssetMake",
+    "RelativePath": "api/Setup/CreateAssetMake",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.CreateAssetMake",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "CreateAssetType",
+    "RelativePath": "api/Setup/CreateAssetType",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.CreateAssetType",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "CreateLifecyclePolicy",
+    "RelativePath": "api/Setup/CreateLifecyclePolicy",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.CreateLifecyclePolicy",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "CreateMemory",
+    "RelativePath": "api/Setup/CreateMemory",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.CreateMemory",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "CreateMotherboard",
+    "RelativePath": "api/Setup/CreateMotherboard",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.CreateMotherboard",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "CreateOS",
+    "RelativePath": "api/Setup/CreateOS",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.CreateOperatingSystem",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "CreateStorage",
+    "RelativePath": "api/Setup/CreateStorage",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.CreateStorage",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "CreateVendor",
+    "RelativePath": "api/Setup/CreateVendor",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.CreateVendor",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "Delete",
+    "RelativePath": "api/Setup/Delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entityType",
+        "Type": "IT_Hardware_Inventory_Management_System.Enums.SetupEntityType2",
+        "IsRequired": false
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "GetAll",
+    "RelativePath": "api/Setup/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entityType",
+        "Type": "IT_Hardware_Inventory_Management_System.Enums.SetupEntityType3",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "GetById",
+    "RelativePath": "api/Setup/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entityType",
+        "Type": "IT_Hardware_Inventory_Management_System.Enums.SetupEntityType",
+        "IsRequired": false
+      },
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "GetAllEmployees",
+    "RelativePath": "api/Setup/GetEmployees",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pagenum",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "GetAllOffices",
+    "RelativePath": "api/Setup/GetOffices",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pagenum",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "UpdateAssetMake",
+    "RelativePath": "api/Setup/UpdateAssetMake",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.AssetMake",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "UpdateAssetType",
+    "RelativePath": "api/Setup/UpdateAssetType",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.AssetType",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "UpdateLifecyclePolicy",
+    "RelativePath": "api/Setup/UpdateLifecyclePolicy",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.AssetLifecyclePolicy",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "UpdateMemory",
+    "RelativePath": "api/Setup/UpdateMemory",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.Memory",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "UpdateMotherboard",
+    "RelativePath": "api/Setup/UpdateMotherboard",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.Motherboard",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "UpdateOS",
+    "RelativePath": "api/Setup/UpdateOS",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.OperatingSystem",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "UpdateStorage",
+    "RelativePath": "api/Setup/UpdateStorage",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.Storage",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IT_Hardware_Inventory_Management_System.Controllers.SetupController",
+    "Method": "UpdateVendor",
+    "RelativePath": "api/Setup/UpdateVendor",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "item",
+        "Type": "IT_Hardware_Inventory_Management_System.Models.VendorSupplier",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

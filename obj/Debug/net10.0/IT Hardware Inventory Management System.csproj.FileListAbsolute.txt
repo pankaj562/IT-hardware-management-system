@@ -1,0 +1,103 @@
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.csproj.AssemblyReference.cache
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.AssemblyInfoInputs.cache
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.AssemblyInfo.cs
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.csproj.CoreCompileInputs.cache
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\appsettings.json
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\IT Hardware Inventory Management System.staticwebassets.endpoints.json
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\IT Hardware Inventory Management System.exe
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\IT Hardware Inventory Management System.deps.json
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\IT Hardware Inventory Management System.runtimeconfig.json
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\IT Hardware Inventory Management System.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\IT Hardware Inventory Management System.pdb
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\Dapper.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\Oracle.ManagedDataAccess.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\System.DirectoryServices.Protocols.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\scopedcss\bundle\IT Hardware Inventory Management System.styles.css
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardw.711BBD07.Up2Date
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\refint\IT Hardware Inventory Management System.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.pdb
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.genruntimeconfig.cache
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\ref\IT Hardware Inventory Management System.dll
+C:\Users\Intern.IT33\source\repos\IT Hardware Inventory Management System\IT Hardware Inventory Management System\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.csproj.AssemblyReference.cache
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.AssemblyInfoInputs.cache
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.AssemblyInfo.cs
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.csproj.CoreCompileInputs.cache
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\appsettings.json
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\IT Hardware Inventory Management System.staticwebassets.endpoints.json
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\IT Hardware Inventory Management System.exe
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\IT Hardware Inventory Management System.deps.json
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\IT Hardware Inventory Management System.runtimeconfig.json
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\IT Hardware Inventory Management System.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\IT Hardware Inventory Management System.pdb
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Dapper.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Oracle.ManagedDataAccess.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\System.DirectoryServices.Protocols.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\scopedcss\bundle\IT Hardware Inventory Management System.styles.css
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardw.711BBD07.Up2Date
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\refint\IT Hardware Inventory Management System.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.pdb
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\IT Hardware Inventory Management System.genruntimeconfig.cache
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\obj\Debug\net10.0\ref\IT Hardware Inventory Management System.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Intern.IT33\Documents\BE\IT Hardware Inventory Management System - Zip\IT Hardware Inventory Management System\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
